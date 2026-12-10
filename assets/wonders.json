@@ -1,0 +1,983 @@
+[
+{
+"id": "eiffel",
+"level": 1,
+"name": "Eiffel Tower",
+"place": "Paris, France",
+"difficulty": "intro",
+"fact": "It took just over two years to build and opened on 31 March 1889 for the Paris world's fair.",
+"facts": [
+"It took just over two years to build and opened on 31 March 1889 for the Paris world's fair.",
+"About 18,000 iron parts and 2.5 million rivets hold it together.",
+"On sunny days the warmed side expands and the tower grows about 6 inches.",
+"It was the tallest structure ever built for 41 years, until the Chrysler Building in 1930."
+],
+"quiz": {
+"q": "How many rivets hold the Eiffel Tower together?",
+"options": [
+"About 25,000",
+"About 2.5 million",
+"About 250 million"
+],
+"answer": 1,
+"why": "About 2.5 million rivets join some 18,000 iron parts.",
+"source": "https://www.livescience.com/29391-eiffel-tower.html"
+}
+},
+{
+"id": "goldengate",
+"level": 2,
+"name": "Golden Gate Bridge",
+"place": "San Francisco, USA",
+"difficulty": "easy",
+"fact": "Its colour, International Orange, was chosen to suit its setting and stand out in fog.",
+"facts": [
+"Its colour, International Orange, was chosen to suit its setting and stand out in fog.",
+"Until 1964 it had the longest suspension span in the world, 4,200 feet (1,280 m).",
+"A safety net under the workers saved 19 men, who called themselves the Half Way to Hell Club."
+],
+"quiz": {
+"q": "What is the bridge's colour called?",
+"options": [
+"Golden Yellow",
+"International Orange",
+"Sunset Red"
+],
+"answer": 1,
+"why": "International Orange was picked to suit the setting.",
+"source": "https://www.nps.gov/places/000/why-is-the-golden-gate-bridge-orange.htm"
+}
+},
+{
+"id": "pisa",
+"level": 3,
+"name": "Leaning Tower of Pisa",
+"place": "Pisa, Italy",
+"difficulty": "normal",
+"fact": "It began to lean while it was still being built, in the 12th century.",
+"facts": [
+"It began to lean while it was still being built, in the 12th century.",
+"Building it took 199 years, in three stages.",
+"By 1990 it leaned 5.5 degrees. Work from 1993 to 2001 brought it back to about 4 degrees.",
+"It holds seven bells, one for each note of the major scale."
+],
+"quiz": {
+"q": "How long did it take to build the tower?",
+"options": [
+"19 years",
+"99 years",
+"199 years"
+],
+"answer": 2,
+"why": "It was built in three stages over 199 years.",
+"source": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+}
+},
+{
+"id": "bigben",
+"level": 4,
+"name": "Big Ben",
+"place": "London, UK",
+"difficulty": "normal",
+"fact": "Big Ben is really the name of the great bell, not the tower.",
+"facts": [
+"Big Ben is really the name of the great bell, not the tower.",
+"The tower was renamed the Elizabeth Tower in 2012.",
+"The great bell weighs 13.5 long tons.",
+"Keepers fine-tune the clock with old pennies: each one changes it by 0.4 seconds a day."
+],
+"quiz": {
+"q": "How do keepers fine-tune the great clock?",
+"options": [
+"With old pennies on the pendulum",
+"With a radio signal",
+"By winding it faster"
+],
+"answer": 0,
+"why": "Each penny changes its speed by 0.4 seconds a day.",
+"source": "https://en.wikipedia.org/wiki/Big_Ben"
+}
+},
+{
+"id": "stonehenge",
+"level": 5,
+"name": "Stonehenge",
+"place": "Wiltshire, England",
+"difficulty": "hard",
+"fact": "It was built in phases from about 3100 BC to about 1600 BC.",
+"facts": [
+"It was built in phases from about 3100 BC to about 1600 BC.",
+"Its bluestones came from the Preseli hills in Wales, about 140 miles away.",
+"It lines up with the sunrise on the summer solstice."
+],
+"quiz": {
+"q": "Where did its bluestones come from?",
+"options": [
+"Wales",
+"France",
+"Scotland"
+],
+"answer": 0,
+"why": "From the Preseli hills, about 140 miles away.",
+"source": "https://en.wikipedia.org/wiki/Stonehenge"
+}
+},
+{
+"id": "towerbridge",
+"level": 6,
+"name": "Tower Bridge",
+"place": "London, UK",
+"difficulty": "relief",
+"fact": "It took eight years to build and opened in 1894.",
+"facts": [
+"It took eight years to build and opened in 1894.",
+"Steam engines once pumped water to power the lifting bridge.",
+"In 1952 a bus jumped the gap when the bridge began to open under it.",
+"It still opens about a thousand times a year."
+],
+"quiz": {
+"q": "What happened to a London bus here in 1952?",
+"options": [
+"It jumped the opening gap",
+"It fell in the river",
+"It got stuck on top"
+],
+"answer": 0,
+"why": "The driver sped up and leapt across.",
+"source": "https://en.wikipedia.org/wiki/Tower_Bridge"
+}
+},
+{
+"id": "sainte",
+"level": 7,
+"name": "Sainte-Chapelle",
+"place": "Paris, France",
+"difficulty": "normal",
+"fact": "It was built in just seven years, from 1241 to 1248.",
+"facts": [
+"It was built in just seven years, from 1241 to 1248.",
+"Its windows hold 1,113 glass scenes and rise about 15 m.",
+"Nearly two-thirds of the original 13th-century glass survives.",
+"The glass was removed and stored safely during World War II."
+],
+"quiz": {
+"q": "How many scenes are in its windows?",
+"options": [
+"113",
+"1,113",
+"11,113"
+],
+"answer": 1,
+"why": "1,113 scenes fill the windows.",
+"source": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/83804-the-sainte-chapelle-and-its-1-113-stained-glass-windows-a-gothic-gem-in-paris/lang/en"
+}
+},
+{
+"id": "neuschwanstein",
+"level": 8,
+"name": "Neuschwanstein Castle",
+"place": "Bavaria, Germany",
+"difficulty": "normal",
+"fact": "King Ludwig II built it as a private retreat.",
+"facts": [
+"King Ludwig II built it as a private retreat.",
+"Just six weeks after the king died in 1886, it opened to paying visitors.",
+"Only about 15 rooms were ever finished.",
+"It inspired the fairy-tale castles of Disneyland."
+],
+"quiz": {
+"q": "How many of its rooms were finished?",
+"options": [
+"About 15",
+"About 150",
+"All of them"
+],
+"answer": 0,
+"why": "Only about 15 rooms and halls were completed.",
+"source": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+}
+},
+{
+"id": "parthenon",
+"level": 9,
+"name": "Parthenon",
+"place": "Athens, Greece",
+"difficulty": "normal",
+"fact": "Work began in 447 BC, and the decoration was finished in 432 BC.",
+"facts": [
+"Work began in 447 BC, and the decoration was finished in 432 BC.",
+"It has almost no straight lines: the floor bulges upward by 10 cm to look perfectly level.",
+"In 1687 gunpowder stored inside blew up and badly damaged it.",
+"It has 8 columns at each end and 17 on each side."
+],
+"quiz": {
+"q": "Why does its floor bulge slightly upward?",
+"options": [
+"To look perfectly level",
+"To drain rain",
+"By accident"
+],
+"answer": 0,
+"why": "The curve corrects the eye, so it looks straight.",
+"source": "https://en.wikipedia.org/wiki/Parthenon"
+}
+},
+{
+"id": "angkorwat",
+"level": 10,
+"name": "Angkor Wat",
+"place": "Siem Reap, Cambodia",
+"difficulty": "superhard",
+"fact": "It is the largest religious complex in the world.",
+"facts": [
+"It is the largest religious complex in the world.",
+"Unlike most temples of its kind, it faces west.",
+"It appears on Cambodia's national flag.",
+"Its moat is 190 metres wide and over 5 km around."
+],
+"quiz": {
+"q": "Which national flag shows Angkor Wat?",
+"options": [
+"Cambodia",
+"Thailand",
+"Vietnam"
+],
+"answer": 0,
+"why": "It is the symbol of Cambodia.",
+"source": "https://en.wikipedia.org/wiki/Angkor_Wat"
+}
+},
+{
+"id": "brooklyn",
+"level": 11,
+"name": "Brooklyn Bridge",
+"place": "New York, USA",
+"difficulty": "intro",
+"fact": "It opened on 24 May 1883 as the first fixed crossing of the East River.",
+"facts": [
+"It opened on 24 May 1883 as the first fixed crossing of the East River.",
+"When it opened, it was the longest suspension bridge in the world.",
+"After the chief engineer fell ill, Emily Warren Roebling helped run the work for 11 years.",
+"In 1884, 21 elephants led by Jumbo paraded across it."
+],
+"quiz": {
+"q": "Who paraded across the bridge in 1884?",
+"options": [
+"21 elephants",
+"A marching band",
+"The President"
+],
+"answer": 0,
+"why": "P.T. Barnum's Jumbo led 21 elephants across.",
+"source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+}
+},
+{
+"id": "montstmichel",
+"level": 12,
+"name": "Mont-Saint-Michel",
+"place": "Normandy, France",
+"difficulty": "easy",
+"fact": "The tide here can rise and fall by about 14 metres.",
+"facts": [
+"The tide here can rise and fall by about 14 metres.",
+"The island lies about one kilometre off the coast of France.",
+"Only about 23 people live there, but more than three million visit each year."
+],
+"quiz": {
+"q": "About how many people live on the island?",
+"options": [
+"23",
+"2,300",
+"23,000"
+],
+"answer": 0,
+"why": "Only about 23, yet three million visit a year.",
+"source": "https://en.wikipedia.org/wiki/Mont-Saint-Michel"
+}
+},
+{
+"id": "alhambra",
+"level": 13,
+"name": "Alhambra",
+"place": "Granada, Spain",
+"difficulty": "normal",
+"fact": "Its name means \"the red one\", after the reddish colour of its walls.",
+"facts": [
+"Its name means \"the red one\", after the reddish colour of its walls.",
+"Building began in 1238 under the first Nasrid ruler.",
+"Twelve marble lions hold up the fountain in the Court of the Lions.",
+"M.C. Escher sketched its tiles, which inspired more than 150 of his drawings."
+],
+"quiz": {
+"q": "What does the name Alhambra mean?",
+"options": [
+"The red one",
+"The high one",
+"The garden"
+],
+"answer": 0,
+"why": "From Arabic al-Hamra, for its reddish walls.",
+"source": "https://en.wikipedia.org/wiki/Alhambra"
+}
+},
+{
+"id": "sydney",
+"level": 14,
+"name": "Sydney Harbour Bridge",
+"place": "Sydney, Australia",
+"difficulty": "normal",
+"fact": "It opened on 19 March 1932 and is nicknamed \"the Coathanger\".",
+"facts": [
+"It opened on 19 March 1932 and is nicknamed \"the Coathanger\".",
+"About six million hand-driven rivets hold it together.",
+"On hot days the steel arch rises by up to 18 cm.",
+"Its arch tops out 134 m above the sea."
+],
+"quiz": {
+"q": "What is its nickname?",
+"options": [
+"The Coathanger",
+"The Paperclip",
+"The Rainbow"
+],
+"answer": 0,
+"why": "Its arch looks like a coat hanger.",
+"source": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+}
+},
+{
+"id": "persepolis",
+"level": 15,
+"name": "Persepolis",
+"place": "Fars, Iran",
+"difficulty": "hard",
+"fact": "Building began around 518 BC under Darius I.",
+"facts": [
+"Building began around 518 BC under Darius I.",
+"Its greatest palace, the Apadana, was used for royal audiences.",
+"In 330 BC Alexander the Great's army took it, and fire destroyed its wooden parts."
+],
+"quiz": {
+"q": "Who took Persepolis in 330 BC?",
+"options": [
+"Alexander the Great",
+"Julius Caesar",
+"Genghis Khan"
+],
+"answer": 0,
+"why": "Fire then destroyed its wooden parts.",
+"source": "https://en.wikipedia.org/wiki/Persepolis"
+}
+},
+{
+"id": "kinkakuji",
+"level": 16,
+"name": "Kinkaku-ji",
+"place": "Kyoto, Japan",
+"difficulty": "relief",
+"fact": "Its top two floors are covered in pure gold leaf.",
+"facts": [
+"Its top two floors are covered in pure gold leaf.",
+"Its story begins in 1397, when a shogun bought the villa.",
+"The original pavilion burned down in 1950 and was rebuilt."
+],
+"quiz": {
+"q": "What covers its top two floors?",
+"options": [
+"Gold leaf",
+"Copper",
+"Lacquer"
+],
+"answer": 0,
+"why": "Pure gold leaf.",
+"source": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+}
+},
+{
+"id": "isfahan",
+"level": 17,
+"name": "Sheikh Lotfollah Mosque",
+"place": "Isfahan, Iran",
+"difficulty": "normal",
+"fact": "It was built from about 1602 to 1619.",
+"facts": [
+"It was built from about 1602 to 1619.",
+"It has no minarets because it was a private mosque for the royal court.",
+"Under its dome a peacock appears, and its tail is the sunlight from the windows."
+],
+"quiz": {
+"q": "Why does it have no minarets?",
+"options": [
+"It was private, for the royal court",
+"They fell in an earthquake",
+"They were never paid for"
+],
+"answer": 0,
+"why": "It served the court, not the public.",
+"source": "https://en.wikipedia.org/wiki/Lotfollah_mosque"
+}
+},
+{
+"id": "notredame",
+"level": 18,
+"name": "Notre-Dame de Paris",
+"place": "Paris, France",
+"difficulty": "normal",
+"fact": "Building began in 1163 and was largely finished by 1260.",
+"facts": [
+"Building began in 1163 and was largely finished by 1260.",
+"It was among the first buildings to use flying buttresses, which let the walls rise higher with bigger windows.",
+"A fire in April 2019 badly damaged it. It reopened in December 2024."
+],
+"quiz": {
+"q": "When did Notre-Dame reopen after the 2019 fire?",
+"options": [
+"2020",
+"December 2024",
+"It is still closed"
+],
+"answer": 1,
+"why": "It reopened in December 2024.",
+"source": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris"
+}
+},
+{
+"id": "machupicchu",
+"level": 19,
+"name": "Machu Picchu",
+"place": "Peru",
+"difficulty": "normal",
+"fact": "It sits on a mountain ridge 2,430 metres high in the Andes.",
+"facts": [
+"It sits on a mountain ridge 2,430 metres high in the Andes.",
+"Its stones were shaped so precisely that they fit together without mortar.",
+"It is believed to have been an estate for the Inca emperor Pachacuti.",
+"It became world famous in 1911 through Hiram Bingham."
+],
+"quiz": {
+"q": "What holds its stone walls together?",
+"options": [
+"Nothing: the stones fit exactly",
+"Sticky rice",
+"Iron pins"
+],
+"answer": 0,
+"why": "The blocks fit together without mortar.",
+"source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+}
+},
+{
+"id": "tajmahal",
+"level": 20,
+"name": "Taj Mahal",
+"place": "Agra, India",
+"difficulty": "superhard",
+"fact": "Shah Jahan built it for his wife Mumtaz Mahal, who died in 1631.",
+"facts": [
+"Shah Jahan built it for his wife Mumtaz Mahal, who died in 1631.",
+"More than 20,000 workers and about 1,000 elephants helped build it.",
+"Its minarets lean slightly outward, so if one fell it would fall away from the tomb.",
+"The marble looks pinkish in the morning, white by day and golden in moonlight."
+],
+"quiz": {
+"q": "How many elephants helped build it?",
+"options": [
+"About 10",
+"About 1,000",
+"About 100,000"
+],
+"answer": 1,
+"why": "About 1,000 elephants hauled materials.",
+"source": "https://history.com/topics/taj-mahal"
+}
+},
+{
+"id": "charlesbridge",
+"level": 21,
+"name": "Charles Bridge",
+"place": "Prague, Czechia",
+"difficulty": "intro",
+"fact": "Building began at 5:31 am on 9 July 1357, a date that reads the same both ways: 1357 9 7 5 31.",
+"facts": [
+"Building began at 5:31 am on 9 July 1357, a date that reads the same both ways: 1357 9 7 5 31.",
+"Until 1841 it was the only way to cross the river Vltava in Prague.",
+"It is 516 metres long with 16 arches."
+],
+"quiz": {
+"q": "What is special about its start time, 1357 9/7 5:31?",
+"options": [
+"It reads the same both ways",
+"It was midnight",
+"It was a leap day"
+],
+"answer": 0,
+"why": "The numbers form a palindrome.",
+"source": "https://en.wikipedia.org/wiki/Charles_Bridge"
+}
+},
+{
+"id": "bluemosque",
+"level": 22,
+"name": "Blue Mosque",
+"place": "Istanbul, Turkey",
+"difficulty": "easy",
+"fact": "It was built from 1609 to 1617.",
+"facts": [
+"It was built from 1609 to 1617.",
+"Inside are 21,043 tiles in more than fifty designs, with tulips, cypress trees and fruit.",
+"Its blue painted decoration gave it its popular name.",
+"It is one of five mosques in Turkey with six minarets."
+],
+"quiz": {
+"q": "How many minarets does it have?",
+"options": [
+"Two",
+"Four",
+"Six"
+],
+"answer": 2,
+"why": "It is one of five Turkish mosques with six.",
+"source": "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque"
+}
+},
+{
+"id": "himeji",
+"level": 23,
+"name": "Himeji Castle",
+"place": "Himeji, Japan",
+"difficulty": "normal",
+"fact": "It is called White Heron Castle, for its bright white walls and bird-like shape.",
+"facts": [
+"It is called White Heron Castle, for its bright white walls and bird-like shape.",
+"In 1945 most of the city burned, but the castle survived intact.",
+"Its paths spiral around the castle to slow down attackers."
+],
+"quiz": {
+"q": "What is its nickname?",
+"options": [
+"White Heron Castle",
+"Golden Crane Castle",
+"Black Crow Castle"
+],
+"answer": 0,
+"why": "For its white walls and bird-like look.",
+"source": "https://en.wikipedia.org/wiki/Himeji_Castle"
+}
+},
+{
+"id": "chartres",
+"level": 24,
+"name": "Chartres Cathedral",
+"place": "Chartres, France",
+"difficulty": "normal",
+"fact": "About 152 of its original 176 stained-glass windows survive.",
+"facts": [
+"About 152 of its original 176 stained-glass windows survive.",
+"After a fire in 1194, it was largely rebuilt within just 25 years.",
+"Its two towers were built at different times and do not match.",
+"A labyrinth is laid into the floor of the nave."
+],
+"quiz": {
+"q": "Why don't its two towers match?",
+"options": [
+"They were built at different times",
+"One was struck by lightning",
+"On purpose, for luck"
+],
+"answer": 0,
+"why": "Built in different periods, with different styles.",
+"source": "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+}
+},
+{
+"id": "newgrange",
+"level": 25,
+"name": "Newgrange",
+"place": "County Meath, Ireland",
+"difficulty": "hard",
+"fact": "It was built around 3100 BC, before Stonehenge and the Egyptian pyramids.",
+"facts": [
+"It was built around 3100 BC, before Stonehenge and the Egyptian pyramids.",
+"At sunrise on the winter solstice, light shines through a roof-box and fills its inner chamber.",
+"Its front is faced with white quartz and ringed by carved kerbstones."
+],
+"quiz": {
+"q": "When does sunlight reach the inner chamber?",
+"options": [
+"Winter solstice sunrise",
+"Every noon",
+"Midsummer night"
+],
+"answer": 0,
+"why": "A roof-box lets the solstice sunrise in.",
+"source": "https://en.wikipedia.org/wiki/Newgrange"
+}
+},
+{
+"id": "duomo",
+"level": 26,
+"name": "Florence Cathedral",
+"place": "Florence, Italy",
+"difficulty": "relief",
+"fact": "Its dome is still the largest masonry dome ever built.",
+"facts": [
+"Its dome is still the largest masonry dome ever built.",
+"Brunelleschi built it without a temporary wooden frame.",
+"It took over 4 million bricks."
+],
+"quiz": {
+"q": "About how many bricks went into the dome?",
+"options": [
+"40,000",
+"400,000",
+"4 million"
+],
+"answer": 2,
+"why": "Over 4 million bricks.",
+"source": "https://en.wikipedia.org/wiki/Florence_Cathedral"
+}
+},
+{
+"id": "shiraz",
+"level": 27,
+"name": "Nasir al-Mulk Mosque",
+"place": "Shiraz, Iran",
+"difficulty": "normal",
+"fact": "It was built from 1876 to 1888.",
+"facts": [
+"It was built from 1876 to 1888.",
+"It is also called the Pink Mosque, after its pink tiles.",
+"Visitors come at sunrise, when sunlight pours through its coloured glass."
+],
+"quiz": {
+"q": "When is the best time to see the coloured light?",
+"options": [
+"Sunrise",
+"Noon",
+"Midnight"
+],
+"answer": 0,
+"why": "Morning sun shines straight through the glass.",
+"source": "https://en.wikipedia.org/wiki/Nasir-ol-Molk_Mosque"
+}
+},
+{
+"id": "forbiddencity",
+"level": 28,
+"name": "Forbidden City",
+"place": "Beijing, China",
+"difficulty": "normal",
+"fact": "It was built from 1406 to 1420 by more than a million workers.",
+"facts": [
+"It was built from 1406 to 1420 by more than a million workers.",
+"It has 980 surviving buildings.",
+"It is the largest preserved royal palace complex in the world.",
+"Almost all its roofs wear yellow glazed tiles."
+],
+"quiz": {
+"q": "What colour are nearly all its roof tiles?",
+"options": [
+"Yellow",
+"Green",
+"Blue"
+],
+"answer": 0,
+"why": "Yellow glazed tiles cover almost every roof.",
+"source": "https://en.wikipedia.org/wiki/Forbidden_City"
+}
+},
+{
+"id": "toweroflondon",
+"level": 29,
+"name": "Tower of London",
+"place": "London, UK",
+"difficulty": "normal",
+"fact": "Its White Tower was built by William the Conqueror, traditionally dated 1078.",
+"facts": [
+"Its White Tower was built by William the Conqueror, traditionally dated 1078.",
+"At least six ravens are kept there: legend says the kingdom will fall if they leave.",
+"It has been a fortress, a treasury, a prison and even a royal zoo.",
+"It is the home of the Crown Jewels."
+],
+"quiz": {
+"q": "Why are ravens kept at the Tower?",
+"options": [
+"Legend says the kingdom falls if they leave",
+"To catch mice",
+"They guard the jewels"
+],
+"answer": 0,
+"why": "At least six stay at all times.",
+"source": "https://en.wikipedia.org/wiki/Tower_of_London"
+}
+},
+{
+"id": "petra",
+"level": 30,
+"name": "Petra",
+"place": "Jordan",
+"difficulty": "superhard",
+"fact": "The Nabataeans carved Petra and survived the desert by collecting rainwater.",
+"facts": [
+"The Nabataeans carved Petra and survived the desert by collecting rainwater.",
+"It is called the Rose City for the colour of its sandstone.",
+"Its famous Treasury is carved straight into the cliff.",
+"The western world knew nothing of it until 1812."
+],
+"quiz": {
+"q": "Why is Petra called the Rose City?",
+"options": [
+"The colour of its sandstone",
+"Its rose gardens",
+"Its perfume trade"
+],
+"answer": 0,
+"why": "Its rock glows rose-pink.",
+"source": "https://en.wikipedia.org/wiki/Petra"
+}
+},
+{
+"id": "chambord",
+"level": 31,
+"name": "Chateau de Chambord",
+"place": "Loire Valley, France",
+"difficulty": "intro",
+"fact": "Its famous double-spiral staircase may have been designed by Leonardo da Vinci, though this is not proven.",
+"facts": [
+"Its famous double-spiral staircase may have been designed by Leonardo da Vinci, though this is not proven.",
+"King Francis I built it as a hunting lodge but stayed there only about seven weeks in total."
+],
+"quiz": {
+"q": "How long did King Francis I stay at his huge chateau?",
+"options": [
+"About seven weeks in total",
+"Twenty years",
+"He never left"
+],
+"answer": 0,
+"why": "Barely seven weeks altogether.",
+"source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Chambord"
+}
+},
+{
+"id": "cordoba",
+"level": 32,
+"name": "Mosque-Cathedral of Cordoba",
+"place": "Cordoba, Spain",
+"difficulty": "easy",
+"fact": "The Great Mosque was begun in 785.",
+"facts": [
+"The Great Mosque was begun in 785.",
+"It has about 850 columns of jasper, onyx, marble, granite and porphyry.",
+"Its first columns were reused from older Roman and Visigothic buildings."
+],
+"quiz": {
+"q": "About how many columns fill its hall?",
+"options": [
+"85",
+"850",
+"8,500"
+],
+"answer": 1,
+"why": "About 850 columns.",
+"source": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+}
+},
+{
+"id": "edinburgh",
+"level": 33,
+"name": "Edinburgh Castle",
+"place": "Edinburgh, Scotland",
+"difficulty": "normal",
+"fact": "It stands on the plug of an extinct volcano.",
+"facts": [
+"It stands on the plug of an extinct volcano.",
+"With 26 sieges, it is called the most besieged place in Great Britain.",
+"A gun is fired every day at exactly one o'clock.",
+"Its oldest building, St Margaret's Chapel, is also the oldest in Edinburgh."
+],
+"quiz": {
+"q": "What does Edinburgh Castle stand on?",
+"options": [
+"An extinct volcano",
+"A coral reef",
+"A sand dune"
+],
+"answer": 0,
+"why": "A plug of an extinct volcano.",
+"source": "https://en.wikipedia.org/wiki/Edinburgh_Castle"
+}
+},
+{
+"id": "ravenna",
+"level": 34,
+"name": "Mausoleum of Galla Placidia",
+"place": "Ravenna, Italy",
+"difficulty": "normal",
+"fact": "It was built between 425 and 450.",
+"facts": [
+"It was built between 425 and 450.",
+"Its dome is a mosaic night sky full of golden stars.",
+"Light enters through thin alabaster window panels.",
+"It is said to have inspired Cole Porter to write \"Night and Day\"."
+],
+"quiz": {
+"q": "What is pictured on its dome?",
+"options": [
+"A starry night sky",
+"A map",
+"The sea"
+],
+"answer": 0,
+"why": "Golden stars on deep blue mosaic.",
+"source": "https://en.wikipedia.org/wiki/Mausoleum_of_Galla_Placidia"
+}
+},
+{
+"id": "stbasil",
+"level": 35,
+"name": "Saint Basil's Cathedral",
+"place": "Moscow, Russia",
+"difficulty": "hard",
+"fact": "It was built from 1555 to 1561 on the orders of Ivan the Terrible.",
+"facts": [
+"It was built from 1555 to 1561 on the orders of Ivan the Terrible.",
+"Its shape is often compared to the flames of a bonfire rising into the sky.",
+"Its bright colours were added in stages, from the 1680s to 1848.",
+"It is made of nine separate chapels."
+],
+"quiz": {
+"q": "Were its bright colours there from the start?",
+"options": [
+"No, added from the 1680s to 1848",
+"Yes, from 1561",
+"They were painted in 2000"
+],
+"answer": 0,
+"why": "They came in stages over 170 years.",
+"source": "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral"
+}
+},
+{
+"id": "hagiasophia",
+"level": 36,
+"name": "Hagia Sophia",
+"place": "Istanbul, Turkey",
+"difficulty": "relief",
+"fact": "It was built for Emperor Justinian between 532 and 537, in under six years.",
+"facts": [
+"It was built for Emperor Justinian between 532 and 537, in under six years.",
+"Its architects were a mathematician and a geometer: Anthemius and Isidore.",
+"For more than 500 years it was the largest church in the world."
+],
+"quiz": {
+"q": "How long did it take to build?",
+"options": [
+"Under six years",
+"Sixty years",
+"Six hundred years"
+],
+"answer": 0,
+"why": "Five years and ten months.",
+"source": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+}
+},
+{
+"id": "borobudur",
+"level": 37,
+"name": "Borobudur",
+"place": "Java, Indonesia",
+"difficulty": "normal",
+"fact": "It is the largest Buddhist temple in the world.",
+"facts": [
+"It is the largest Buddhist temple in the world.",
+"It is decorated with 2,672 carved relief panels.",
+"It lay hidden for centuries under volcanic ash and jungle."
+],
+"quiz": {
+"q": "What hid Borobudur for centuries?",
+"options": [
+"Volcanic ash and jungle",
+"Sand dunes",
+"A lake"
+],
+"answer": 0,
+"why": "Ash and jungle growth covered it.",
+"source": "https://en.wikipedia.org/wiki/Borobudur"
+}
+},
+{
+"id": "potala",
+"level": 38,
+"name": "Potala Palace",
+"place": "Lhasa, Tibet",
+"difficulty": "normal",
+"fact": "It stands about 3,700 metres above sea level.",
+"facts": [
+"It stands about 3,700 metres above sea level.",
+"It has more than 1,000 rooms.",
+"Building began in 1645. The White Palace came first; the Red Palace was added in the 1690s."
+],
+"quiz": {
+"q": "About how many rooms does it have?",
+"options": [
+"About 100",
+"More than 1,000",
+"About 50,000"
+],
+"answer": 1,
+"why": "More than 1,000 rooms.",
+"source": "https://en.wikipedia.org/wiki/Potala_Palace"
+}
+},
+{
+"id": "carcassonne",
+"level": 39,
+"name": "Carcassonne",
+"place": "Occitanie, France",
+"difficulty": "normal",
+"fact": "Its walled city has two rings of walls and 52 towers.",
+"facts": [
+"Its walled city has two rings of walls and 52 towers.",
+"The architect Viollet-le-Duc restored it from 1853 to 1879.",
+"His slate roofs are still debated: the region traditionally used clay tiles.",
+"It became a UNESCO World Heritage Site in 1997."
+],
+"quiz": {
+"q": "How many towers ring the old city?",
+"options": [
+"12",
+"52",
+"152"
+],
+"answer": 1,
+"why": "Two walls and 52 towers.",
+"source": "https://en.wikipedia.org/wiki/Carcassonne"
+}
+},
+{
+"id": "greatwall",
+"level": 40,
+"name": "Great Wall of China",
+"place": "China",
+"difficulty": "superhard",
+"fact": "A 2012 survey measured all its walls and trenches at 21,196 km.",
+"facts": [
+"A 2012 survey measured all its walls and trenches at 21,196 km.",
+"Its first walls date to the 7th century BC.",
+"Ming builders held bricks together with mortar made from sticky rice and lime."
+],
+"quiz": {
+"q": "What was mixed into Ming-era mortar?",
+"options": [
+"Sticky rice",
+"Honey",
+"Seaweed"
+],
+"answer": 0,
+"why": "Sticky rice soup with slaked lime.",
+"source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+}
+}
+]
