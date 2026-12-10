@@ -269,6 +269,6 @@
   const vid = $('#trailerVid');
   if (vid) {
     new IntersectionObserver(([e]) => { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(() => { }); } else vid.pause(); }, { threshold: .35 }).observe(vid);
-    $('#soundBtn').addEventListener('click', () => { vid.currentTime = 0; vid.play().catch(() => { }); (vid.requestFullscreen || vid.webkitRequestFullscreen || vid.webkitEnterFullscreen || (() => { })).call(vid); });
+    $('#soundBtn').addEventListener('click', () => { vid.muted = !vid.muted; if (!vid.muted) { vid.currentTime = 0; } vid.play().catch(() => { }); $('#soundBtn').textContent = vid.muted ? 'Play with sound' : 'Mute'; });
   }
 })();
