@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F36G3M2Y7Y.app.skymesh.keystone"],
+        "components": [
+          { "/": "/daily", "comment": "A Daily Wonder challenge" },
+          { "/": "/daily/", "comment": "A Daily Wonder challenge" }
+        ]
+      }
+    ]
+  }
+}
