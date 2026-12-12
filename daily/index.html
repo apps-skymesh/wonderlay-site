@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daily Wonder challenge · Wonderlay</title>
+  <meta name="description" content="You've been challenged. Clear the same Daily Wonder board in Wonderlay on iPhone or iPad.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070c17">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="Wonderlay">
+  <meta property="og:title" content="Can you beat my Daily Wonder?">
+  <meta property="og:description" content="Same board, same tiles. Clear it in Wonderlay on iPhone or iPad.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://wonderlay.skymesh.app/assets/img/og.jpg?v=60">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="nav solid">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/img/icon.png" alt="" width="36" height="36"><span>Wonderlay</span></a>
+      <nav class="nav-links"><a href="/#wonders">Wonders</a><a href="/support">Support</a><a class="btn btn-gold" href="/#get">Get Wonderlay</a></nav>
+    </div>
+  </header>
+
+  <section class="page-hero" style="--bg:url('/assets/w/montstmichel_fact.webp')">
+    <div class="wrap">
+      <span class="kicker" id="day">Daily Wonder</span>
+      <h1>You've been <span class="gold-text">challenged.</span></h1>
+      <p>Clear the same board with the same tiles, and beat your friend's score.</p>
+      <p style="margin-top:28px;display:flex;flex-wrap:wrap;gap:14px">
+        <a class="btn btn-gold btn-lg" id="open" href="/#get">Open in Wonderlay</a>
+        <a class="btn btn-ghost btn-lg" href="/#get">Get Wonderlay</a>
+      </p>
+      <p id="codeLine" hidden>In the game, go to Daily, then Challenge code, and enter <strong id="code"></strong>.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© 2026 Skymesh LLC</span>
+      <nav><a href="/">Home</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="mailto:apps@skymesh.app">Contact</a></nav>
+    </div>
+  </footer>
+  <script>
+    const code = new URLSearchParams(location.search).get('code') || '';
+    const match = /^(20\d\d)(\d\d)(\d\d)$/.exec(code);
+    const date = match && new Date(Date.UTC(+match[1], +match[2] - 1, +match[3]));
+    if (date && date.getUTCMonth() === +match[2] - 1 && date.getUTCDate() === +match[3]) {
+      document.getElementById('day').textContent = 'Daily Wonder · ' +
+        date.toLocaleDateString(undefined, { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+      document.getElementById('open').href = 'wonderlay://daily/v1/' + code + '?via=share';
+      document.getElementById('code').textContent = code;
+      document.getElementById('codeLine').hidden = false;
+    } else {
+      document.getElementById('open').remove();
+    }
+  </script>
+</body>
+</html>
