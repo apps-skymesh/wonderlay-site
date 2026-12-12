@@ -53,7 +53,7 @@
   }
 
   /* ---------- data ---------- */
-  const dataP = fetch('/assets/wonders.json').then(r => r.json());
+  const dataP = fetch('/assets/wonders.json?v=60').then(r => r.json());
 
   /* ---------- playable demo ---------- */
   const demoWonders = [
@@ -212,18 +212,20 @@
   /* ---------- wonders rail + lightbox ---------- */
   const rail = $('#rail'), lb = $('#lb');
   const diffLabel = { intro: 'Gentle', easy: 'Easy', normal: 'Normal', relief: 'Breather', hard: 'Hard', superhard: 'Super Hard' };
+  // Wonders 41 to 60 have one painting so far; "art" in wonders.json names it.
+  const art = (w) => `/assets/w/${w.id}_${w.art || 'fact'}.webp`;
   dataP.then(d => {
     rail.innerHTML = d.map((w, i) => `
       <button class="card" type="button" data-i="${i}" aria-label="${w.name}, ${w.place}">
-        <img src="/assets/w/${w.id}_fact.webp" alt="${w.name}, painted" loading="lazy" decoding="async" width="540" height="1173">
+        <img src="${art(w)}" alt="${w.name}, painted" loading="lazy" decoding="async" width="540" height="1173">
         <span class="lvl">Level ${w.level}</span>
         <span class="diff ${w.difficulty}">${diffLabel[w.difficulty] || ''}</span>
         <span class="cap"><b>${w.name}</b><span>${w.place}</span></span>
       </button>`).join('');
     rail.addEventListener('click', e => {
       const c = e.target.closest('.card'); if (!c) return; const w = d[+c.dataset.i];
-      $('#lbImg').src = `/assets/w/${w.id}_fact.webp`; $('#lbImg').alt = `${w.name}, painted`;
-      $('#lbLvl').textContent = `Wonder ${w.level} of 40 · ${diffLabel[w.difficulty]}`;
+      $('#lbImg').src = art(w); $('#lbImg').alt = `${w.name}, painted`;
+      $('#lbLvl').textContent = `Wonder ${w.level} of ${d.length} · ${diffLabel[w.difficulty]}`;
       $('#lbName').textContent = w.name; $('#lbPlace').textContent = w.place;
       $('#lbFacts').innerHTML = w.facts.map(f => `<li>${f}</li>`).join('');
       lb.showModal();

@@ -979,5 +979,265 @@
 "why": "Sticky rice soup with slaked lime.",
 "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
 }
+},
+{
+"id": "giza",
+"level": 41,
+"name": "Pyramids of Giza",
+"place": "Giza, Egypt",
+"difficulty": "relief",
+"fact": "The Giza plateau holds three great pyramids associated with the pharaohs Khufu, Khafre and Menkaure.",
+"facts": [
+"The Giza plateau holds three great pyramids associated with the pharaohs Khufu, Khafre and Menkaure.",
+"Khufu’s Great Pyramid is the only one of the Seven Wonders of the Ancient World still standing."
+],
+"art": "play"
+},
+{
+"id": "karnak",
+"level": 42,
+"name": "Karnak",
+"place": "Luxor, Egypt",
+"difficulty": "easy",
+"fact": "Karnak is part of ancient Thebes, the city known today as Luxor.",
+"facts": [
+"Karnak is part of ancient Thebes, the city known today as Luxor.",
+"The temples at Karnak stand on the east bank of the Nile. The royal tombs of the Valley of the Kings lie across the river."
+],
+"art": "play"
+},
+{
+"id": "abusimbel",
+"level": 43,
+"name": "Abu Simbel",
+"place": "Aswan Governorate, Egypt",
+"difficulty": "normal",
+"fact": "Four colossal seated statues of Ramesses II flank the entrance to the Great Temple.",
+"facts": [
+"Four colossal seated statues of Ramesses II flank the entrance to the Great Temple.",
+"The temples were moved to higher ground in the twentieth century to protect them from rising water."
+],
+"art": "play"
+},
+{
+"id": "lalibela",
+"level": 44,
+"name": "Rock-Hewn Churches of Lalibela",
+"place": "Lalibela, Ethiopia",
+"difficulty": "normal",
+"fact": "Eleven medieval churches at Lalibela were carved from living rock.",
+"facts": [
+"Eleven medieval churches at Lalibela were carved from living rock.",
+"Trenches, passages and tunnels connect parts of the church complex."
+],
+"art": "play"
+},
+{
+"id": "greatzimbabwe",
+"level": 45,
+"name": "Great Zimbabwe",
+"place": "Masvingo, Zimbabwe",
+"difficulty": "hard",
+"fact": "The walls of Great Zimbabwe were built from granite blocks laid without mortar.",
+"facts": [
+"The walls of Great Zimbabwe were built from granite blocks laid without mortar.",
+"The site has three main parts known as the Hill Complex, the Great Enclosure and the Valley Ruins."
+],
+"art": "play"
+},
+{
+"id": "kilwa",
+"level": 46,
+"name": "Kilwa Kisiwani",
+"place": "Kilwa District, Tanzania",
+"difficulty": "relief",
+"fact": "Kilwa Kisiwani was an island port on the East African coast.",
+"facts": [
+"Kilwa Kisiwani was an island port on the East African coast.",
+"Kilwa’s merchants traded across the Indian Ocean. Its ruins include mosques and the palace of Husuni Kubwa."
+],
+"art": "play"
+},
+{
+"id": "djenne",
+"level": 47,
+"name": "Great Mosque of Djenné",
+"place": "Djenné, Mali",
+"difficulty": "normal",
+"fact": "Djenné is known for earthen architecture. The Great Mosque stands at the heart of the old town.",
+"facts": [
+"Djenné is known for earthen architecture. The Great Mosque stands at the heart of the old town.",
+"Projecting wooden beams give the mosque its distinctive outline and help workers reach its walls for maintenance."
+],
+"art": "play"
+},
+{
+"id": "aitbenhaddou",
+"level": 48,
+"name": "Aït Benhaddou",
+"place": "Ouarzazate Province, Morocco",
+"difficulty": "normal",
+"fact": "Aït Benhaddou is a ksar, a group of earthen buildings within defensive walls.",
+"facts": [
+"Aït Benhaddou is a ksar, a group of earthen buildings within defensive walls.",
+"The settlement stood along an old caravan route between the Sahara and Marrakesh."
+],
+"art": "play"
+},
+{
+"id": "eljem",
+"level": 49,
+"name": "Amphitheatre of El Jem",
+"place": "El Jem, Tunisia",
+"difficulty": "normal",
+"fact": "The amphitheatre at El Jem is a monumental Roman arena built in the third century.",
+"facts": [
+"The amphitheatre at El Jem is a monumental Roman arena built in the third century.",
+"Its stone arches surround an oval arena. Visitors can also see underground service passages."
+],
+"art": "play"
+},
+{
+"id": "volubilis",
+"level": 50,
+"name": "Volubilis",
+"place": "Meknès Prefecture, Morocco",
+"difficulty": "superhard",
+"fact": "Volubilis preserves streets, houses and public buildings from a Roman-era city in Morocco.",
+"facts": [
+"Volubilis preserves streets, houses and public buildings from a Roman-era city in Morocco.",
+"Some of its houses still contain patterned mosaic floors."
+],
+"art": "play"
+},
+{
+"id": "chichenitza",
+"level": 51,
+"name": "Chichén Itzá",
+"place": "Yucatán, Mexico",
+"difficulty": "relief",
+"fact": "El Castillo is the stepped pyramid that dominates the central area of Chichén Itzá.",
+"facts": [
+"El Castillo is the stepped pyramid that dominates the central area of Chichén Itzá.",
+"The city’s monuments reflect a mix of Maya traditions and influences from central Mexico."
+],
+"art": "play"
+},
+{
+"id": "palenque",
+"level": 52,
+"name": "Palenque",
+"place": "Chiapas, Mexico",
+"difficulty": "easy",
+"fact": "Palenque is a Maya city set against the forested foothills of Chiapas.",
+"facts": [
+"Palenque is a Maya city set against the forested foothills of Chiapas.",
+"Reliefs and carved inscriptions preserve details about the city’s rulers and history."
+],
+"art": "play"
+},
+{
+"id": "tikal",
+"level": 53,
+"name": "Tikal",
+"place": "Petén, Guatemala",
+"difficulty": "normal",
+"fact": "The temples of Tikal rise above the tropical forest in northern Guatemala.",
+"facts": [
+"The temples of Tikal rise above the tropical forest in northern Guatemala.",
+"Tikal National Park protects both the ancient Maya city and the forest around it."
+],
+"art": "play"
+},
+{
+"id": "copan",
+"level": 54,
+"name": "Copán",
+"place": "Copán Ruinas, Honduras",
+"difficulty": "normal",
+"fact": "Copán is known for its carved monuments, plazas and Maya inscriptions.",
+"facts": [
+"Copán is known for its carved monuments, plazas and Maya inscriptions.",
+"The Hieroglyphic Stairway carries a long text carved into stone steps."
+],
+"art": "play"
+},
+{
+"id": "teotihuacan",
+"level": 55,
+"name": "Teotihuacán",
+"place": "State of Mexico, Mexico",
+"difficulty": "hard",
+"fact": "The Pyramid of the Sun and the Pyramid of the Moon stand along the great avenue at Teotihuacán.",
+"facts": [
+"The Pyramid of the Sun and the Pyramid of the Moon stand along the great avenue at Teotihuacán.",
+"The old city was laid out on a grid and included large residential compounds."
+],
+"art": "play"
+},
+{
+"id": "cahokia",
+"level": 56,
+"name": "Cahokia Mounds",
+"place": "Illinois, United States",
+"difficulty": "relief",
+"fact": "Cahokia was a large settlement of the Mississippian culture near the Mississippi River.",
+"facts": [
+"Cahokia was a large settlement of the Mississippian culture near the Mississippi River.",
+"Monks Mound is the largest earthen mound at the site. It was built in terraces."
+],
+"art": "play"
+},
+{
+"id": "mesaverde",
+"level": 57,
+"name": "Cliff Palace",
+"place": "Mesa Verde, Colorado, United States",
+"difficulty": "normal",
+"fact": "Ancestral Pueblo people built Cliff Palace beneath a natural rock overhang at Mesa Verde.",
+"facts": [
+"Ancestral Pueblo people built Cliff Palace beneath a natural rock overhang at Mesa Verde.",
+"Its rooms and round kivas are built into a sandstone alcove."
+],
+"art": "play"
+},
+{
+"id": "chanchan",
+"level": 58,
+"name": "Chan Chan",
+"place": "Trujillo, Peru",
+"difficulty": "normal",
+"fact": "Chan Chan was the capital of the Chimú kingdom on Peru’s northern coast.",
+"facts": [
+"Chan Chan was the capital of the Chimú kingdom on Peru’s northern coast.",
+"The city’s adobe compounds include walls decorated with geometric and marine designs."
+],
+"art": "play"
+},
+{
+"id": "rapanui",
+"level": 59,
+"name": "Ahu Tongariki",
+"place": "Rapa Nui, Chile",
+"difficulty": "normal",
+"fact": "The stone figures of Rapa Nui are called moai. Many stand on platforms called ahu.",
+"facts": [
+"The stone figures of Rapa Nui are called moai. Many stand on platforms called ahu.",
+"Ahu Tongariki is a long coastal platform with fifteen standing moai."
+],
+"art": "play"
+},
+{
+"id": "tiwanaku",
+"level": 60,
+"name": "Tiwanaku",
+"place": "La Paz Department, Bolivia",
+"difficulty": "superhard",
+"fact": "Tiwanaku was a major political and ceremonial center in the Andean highlands.",
+"facts": [
+"Tiwanaku was a major political and ceremonial center in the Andean highlands.",
+"The Gateway of the Sun is a stone monument decorated with a central figure and rows of smaller figures."
+],
+"art": "play"
 }
 ]
