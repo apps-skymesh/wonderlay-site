@@ -263,7 +263,7 @@
     if (navigator.share) { try { await navigator.share({ title: 'Wonderlay', text, url }); } catch (_) { } }
     else { try { await navigator.clipboard.writeText(`${text} ${url}`); toast('Link copied. Paste it anywhere.'); } catch (_) { toast(url); } }
   };
-  $('#shareBtn').addEventListener('click', () => share("Match tiles, build the world's wonders. Wonderlay is coming to iPhone and iPad."));
+  $('#shareBtn').addEventListener('click', () => share("Match tiles, build the world's wonders. Wonderlay is out now on iPhone and iPad."));
   $('#copyBtn').addEventListener('click', async () => { try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch (_) { toast(url); } });
   $('#qShare').addEventListener('click', () => share(total ? `I scored ${score}/${total} on the Wonderlay world-wonders quiz. Can you beat me?` : 'How well do you know the world\'s wonders? Try the Wonderlay quiz.'));
 
