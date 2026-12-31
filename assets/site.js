@@ -16,7 +16,7 @@
   if (!$('#screen')) return; // legal pages stop here
 
   /* ---------- hero slideshow ---------- */
-  const heroSet = [['eiffel', 'Eiffel Tower, Paris'], ['tajmahal', 'Taj Mahal, Agra'], ['machupicchu', 'Machu Picchu, Peru'], ['kinkakuji', 'Kinkaku-ji, Kyoto'], ['goldengate', 'Golden Gate Bridge, San Francisco'], ['petra', 'Petra, Jordan'], ['neuschwanstein', 'Neuschwanstein, Bavaria'], ['isfahan', 'Sheikh Lotfollah Mosque, Isfahan']];
+  const heroSet = [['goldengate', 'Golden Gate Bridge, San Francisco'], ['tajmahal', 'Taj Mahal, Agra'], ['montstmichel', 'Mont-Saint-Michel, France'], ['sydney', 'Sydney Harbour Bridge, Australia'], ['greatwall', 'Great Wall, China']];
   const heroBg = $('#heroBg'); const nowName = $('#nowName');
   const layers = heroSet.map(([id]) => { const d = document.createElement('div'); d.dataset.src = `/assets/w/${id}_fact_l.webp`; heroBg.appendChild(d); return d; });
   let hi = 0;
@@ -53,14 +53,20 @@
   }
 
   /* ---------- data ---------- */
-  const dataP = fetch('/assets/wonders.json?v=60').then(r => r.json());
+  // Only the game's approved marketing list may feed the rail, marquee, lightbox and quiz.
+  // A newly added in-game location stays private to the game until explicitly reviewed.
+  const featured = new Set([
+    'goldengate', 'brooklyn', 'cahokia', 'mesaverde', 'bigben', 'stonehenge',
+    'towerbridge', 'toweroflondon', 'edinburgh', 'newgrange', 'notredame', 'chartres',
+    'montstmichel', 'carcassonne', 'charlesbridge', 'tajmahal', 'forbiddencity', 'greatwall', 'sydney'
+  ]);
+  const art = (w) => `/assets/w/${w.id}_${w.art || 'fact'}.webp`;
+  const dataP = fetch('/assets/wonders.json?v=100').then(r => r.json())
+    .then(rows => rows.filter(w => featured.has(w.id)));
 
   /* ---------- playable demo ---------- */
   const demoWonders = [
-    { id: 'eiffel', name: 'Eiffel Tower', lvl: 'Level 1 · Paris', fact: 'About <b>2.5 million rivets</b> hold its 18,000 iron parts together.' },
-    { id: 'tajmahal', name: 'Taj Mahal', lvl: 'Level 20 · Agra', fact: 'Its minarets lean slightly outward, so if one fell <b>it would fall away from the tomb</b>.' },
-    { id: 'kinkakuji', name: 'Kinkaku-ji', lvl: 'Level 16 · Kyoto', fact: 'Its top two floors are covered in <b>pure gold leaf</b>.' },
-    { id: 'machupicchu', name: 'Machu Picchu', lvl: 'Level 19 · Peru', fact: 'Its stones were shaped so precisely that they fit together <b>without mortar</b>.' },
+    { id: 'tajmahal', name: 'Taj Mahal', lvl: 'Agra, India', fact: 'Its minarets lean slightly outward, so if one fell <b>it would fall away from the tomb</b>.' },
   ];
   // board slots: x, y in tile units, z layer
   const SLOTS = [];
@@ -97,7 +103,7 @@
     const w = demoWonders[i];
     screen.style.setProperty('--atlas', `url('/assets/img/tiles-${w.id}.webp')`);
     $('#bgPlay').style.backgroundImage = `url('/assets/w/${w.id}_play.webp')`;
-    $('#bgFact').style.backgroundImage = `url('/assets/w/${w.id}_fact.webp')`;
+    $('#bgFact').style.backgroundImage = `url('${art(w)}')`;
     $('#wName').textContent = w.name; $('#wLvl').textContent = w.lvl;
     $('#winName').textContent = w.name; $('#winFact').innerHTML = w.fact;
     const n = demoWonders[(i + 1) % demoWonders.length]; [`/assets/img/tiles-${n.id}.webp`, `/assets/w/${n.id}_play.webp`, `/assets/w/${n.id}_fact.webp`].forEach(s => { new Image().src = s; });
@@ -213,19 +219,18 @@
   const rail = $('#rail'), lb = $('#lb');
   const diffLabel = { intro: 'Gentle', easy: 'Easy', normal: 'Normal', relief: 'Breather', hard: 'Hard', superhard: 'Super Hard' };
   // Wonders 41 to 60 have one painting so far; "art" in wonders.json names it.
-  const art = (w) => `/assets/w/${w.id}_${w.art || 'fact'}.webp`;
   dataP.then(d => {
     rail.innerHTML = d.map((w, i) => `
       <button class="card" type="button" data-i="${i}" aria-label="${w.name}, ${w.place}">
         <img src="${art(w)}" alt="${w.name}, painted" loading="lazy" decoding="async" width="540" height="1173">
-        <span class="lvl">Level ${w.level}</span>
+        <span class="lvl">Stop ${i + 1}</span>
         <span class="diff ${w.difficulty}">${diffLabel[w.difficulty] || ''}</span>
         <span class="cap"><b>${w.name}</b><span>${w.place}</span></span>
       </button>`).join('');
     rail.addEventListener('click', e => {
       const c = e.target.closest('.card'); if (!c) return; const w = d[+c.dataset.i];
       $('#lbImg').src = art(w); $('#lbImg').alt = `${w.name}, painted`;
-      $('#lbLvl').textContent = `Wonder ${w.level} of ${d.length} · ${diffLabel[w.difficulty]}`;
+      $('#lbLvl').textContent = `Preview ${+c.dataset.i + 1} of ${d.length} · ${diffLabel[w.difficulty]}`;
       $('#lbName').textContent = w.name; $('#lbPlace').textContent = w.place;
       $('#lbFacts').innerHTML = w.facts.map(f => `<li>${f}</li>`).join('');
       lb.showModal();
@@ -242,7 +247,7 @@
   let qList = [], qi = 0, score = 0, total = 0;
   const renderQ = () => {
     const w = qList[qi % qList.length], q = w.quiz;
-    $('#qImg').style.backgroundImage = `url('/assets/w/${w.id}_fact.webp')`; $('#qImg').setAttribute('aria-label', w.name);
+    $('#qImg').style.backgroundImage = `url('${art(w)}')`; $('#qImg').setAttribute('aria-label', w.name);
     $('#qWhere').textContent = `${w.name} · ${w.place}`; $('#qQ').textContent = q.q; $('#qWhy').textContent = '';
     $('#qOpts').innerHTML = q.options.map((o, i) => `<button class="opt" type="button" data-i="${i}">${o}</button>`).join('');
   };
@@ -266,11 +271,4 @@
   $('#shareBtn').addEventListener('click', () => share("Match tiles, build the world's wonders. Wonderlay is coming to iPhone and iPad."));
   $('#copyBtn').addEventListener('click', async () => { try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch (_) { toast(url); } });
   $('#qShare').addEventListener('click', () => share(total ? `I scored ${score}/${total} on the Wonderlay world-wonders quiz. Can you beat me?` : 'How well do you know the world\'s wonders? Try the Wonderlay quiz.'));
-
-  /* ---------- trailer ---------- */
-  const vid = $('#trailerVid');
-  if (vid) {
-    new IntersectionObserver(([e]) => { if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(() => { }); } else vid.pause(); }, { threshold: .35 }).observe(vid);
-    $('#soundBtn').addEventListener('click', () => { vid.muted = !vid.muted; if (!vid.muted) { vid.currentTime = 0; } vid.play().catch(() => { }); $('#soundBtn').textContent = vid.muted ? 'Play with sound' : 'Mute'; });
-  }
 })();

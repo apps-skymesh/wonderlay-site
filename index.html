@@ -3,29 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Wonderlay: Tile Match Puzzle · Match tiles, build the world's wonders</title>
-  <meta name="description" content="A calm, beautiful triple tile-match puzzle across 60 world wonders. Clear the tiles, watch the Eiffel Tower, the Taj Mahal and Machu Picchu come to life, and learn a true story at every stop. No ads. Plays offline. Coming soon to iPhone and iPad.">
+  <title>Wonderlay: Triple Tile Match · Match tiles, build the world's wonders</title>
+  <meta name="description" content="A calm, beautiful triple tile-match puzzle across 100 world wonders. Clear the tiles, watch the Golden Gate Bridge, the Taj Mahal and the Great Wall come to life, and learn a true story at every stop. No ads. Plays offline. Coming soon to iPhone and iPad.">
   <meta name="theme-color" content="#070c17">
   <link rel="canonical" href="https://wonderlay.skymesh.app/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:site_name" content="Wonderlay">
   <meta property="og:title" content="Wonderlay: Match tiles, build the world's wonders">
-  <meta property="og:description" content="A triple tile-match puzzle across 60 painted world wonders. No ads, plays offline. Coming soon to iPhone and iPad.">
+  <meta property="og:description" content="A triple tile-match puzzle across 100 painted world wonders. No ads, plays offline. Coming soon to iPhone and iPad.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wonderlay.skymesh.app/">
-  <meta property="og:image" content="https://wonderlay.skymesh.app/assets/img/og.jpg?v=60">
+  <meta property="og:image" content="https://wonderlay.skymesh.app/assets/img/icon-1024.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://wonderlay.skymesh.app/assets/img/og.jpg?v=60">
+  <meta name="twitter:image" content="https://wonderlay.skymesh.app/assets/img/icon-1024.png">
   <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="/assets/w/eiffel_fact_l.webp">
+  <link rel="preload" as="image" href="/assets/w/goldengate_fact_l.webp">
   <link rel="stylesheet" href="/assets/site.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
-    {"@type":"MobileApplication","name":"Wonderlay: Tile Match Puzzle","alternateName":"Wonderlay","operatingSystem":"iOS 26, iPadOS 26","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","description":"A triple tile-match puzzle across 60 painted world wonders, with a true story after every win.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Skymesh LLC","email":"apps@skymesh.app"},"image":"https://wonderlay.skymesh.app/assets/img/icon-1024.png"},
+    {"@type":"MobileApplication","name":"Wonderlay: Triple Tile Match","alternateName":"Wonderlay","operatingSystem":"iOS 26, iPadOS 26","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","description":"A triple tile-match puzzle across 100 painted world wonders, with a true story after every win.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Skymesh LLC","email":"apps@skymesh.app"},"image":"https://wonderlay.skymesh.app/assets/img/icon-1024.png"},
     {"@type":"WebSite","name":"Wonderlay","url":"https://wonderlay.skymesh.app/"}
   ]}
   </script>
@@ -208,13 +208,6 @@
     .score b { color: var(--gold-hi); }
     @media (max-width: 860px) { .quiz-wrap { grid-template-columns: 1fr; } .quiz-img { min-height: 260px; } .quiz-img::after { background: linear-gradient(180deg, transparent 50%, #0f1a31); } }
 
-    /* Trailer */
-    .trailer { display: grid; grid-template-columns: 1fr auto; gap: clamp(40px, 6vw, 80px); align-items: center; }
-    .trailer video { width: min(380px, 80vw); aspect-ratio: 9 / 16; border-radius: 30px; border: 1px solid var(--line); box-shadow: 0 60px 120px -40px rgba(0,0,0,.95), 0 0 80px -20px rgba(233,189,98,.25); background: #000; object-fit: cover; }
-    .trailer h2 { font-size: clamp(2.5rem, 4.8vw, 4rem); margin: 20px 0 0; }
-    .trailer p { color: var(--ink-2); font-size: 1.12rem; margin: 22px 0 30px; max-width: 520px; }
-    @media (max-width: 860px) { .trailer { grid-template-columns: 1fr; justify-items: center; text-align: center; } .trailer .cta-row { justify-content: center; } }
-
     /* Features */
     .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-soft); border: 1px solid var(--line-soft); border-radius: 28px; overflow: hidden; }
     .feature { background: var(--night); padding: 38px 34px; transition: background .4s; }
@@ -245,7 +238,7 @@
   <header class="nav" id="nav">
     <div class="wrap">
       <a class="brand" href="/"><img src="/assets/img/icon.png" alt="" width="36" height="36"><span>Wonderlay</span></a>
-      <nav class="nav-links"><a href="#how">How it plays</a><a href="#wonders">Wonders</a><a href="#quiz">Quiz</a><a href="#trailer">Trailer</a><a class="btn btn-gold" href="#get">Get Wonderlay</a></nav>
+      <nav class="nav-links"><a href="#how">How it plays</a><a href="#wonders">Wonders</a><a href="#quiz">Quiz</a><a class="btn btn-gold" href="#get">Get Wonderlay</a></nav>
     </div>
   </header>
 
@@ -255,9 +248,9 @@
     <canvas class="motes" id="motes" aria-hidden="true"></canvas>
     <div class="wrap hero-grid">
       <div>
-        <span class="kicker">Triple tile match · 60 world wonders</span>
+        <span class="kicker">Triple tile match · 100 world wonders</span>
         <h1>Match tiles.<br>Build the world's <em class="gold-text">wonders.</em></h1>
-        <p class="lede">Clear a pile of hand-carved tiles, three at a time, and watch the Eiffel Tower, the Taj Mahal and Machu Picchu come to life, each painted in rich detail. Every win ends with a true story you'll want to share.</p>
+        <p class="lede">Clear a pile of hand-carved tiles, three at a time, and watch the Golden Gate Bridge, the Taj Mahal and the Great Wall come to life, each painted in rich detail. Every win ends with a true story you'll want to share.</p>
         <div class="cta-row">
           <a class="btn btn-gold btn-lg" href="#get">Join the beta</a>
           <a class="store-badge" href="#get" aria-label="Coming soon to the App Store">
@@ -273,16 +266,16 @@
             <div class="island"></div>
             <div class="scr-bg play" id="bgPlay"></div>
             <div class="scr-bg fact" id="bgFact"></div>
-            <div class="scr-top"><b id="wName">Eiffel Tower</b><small id="wLvl">Level 1 · Paris</small></div>
+            <div class="scr-top"><b id="wName">Taj Mahal</b><small id="wLvl">Agra, India</small></div>
             <div class="board" id="board" aria-label="Playable demo board"></div>
             <div class="tray" id="tray"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <div class="tools"><button type="button" id="undoBtn">Undo</button><button type="button" id="hintBtn">Hint</button><button type="button" id="shuffleBtn">Shuffle</button></div>
             <div class="win-card" id="winCard">
               <div class="stars">★★★</div>
               <div class="ribbon">Brilliant!</div>
-              <h4 id="winName">Eiffel Tower</h4>
+              <h4 id="winName">Taj Mahal</h4>
               <p id="winFact"></p>
-              <button class="btn btn-gold" type="button" id="nextBtn">Next wonder</button>
+              <button class="btn btn-gold" type="button" id="nextBtn">Play again</button>
             </div>
             <div class="fail-card" id="failCard"><div><h4>Tray full</h4><p>Plan a few tiles ahead.</p><button class="btn btn-gold" type="button" id="retryBtn">Try again</button></div></div>
           </div>
@@ -290,7 +283,7 @@
         <div class="hint-label">Go on, play a wonder</div>
       </div>
     </div>
-    <div class="now-showing" id="nowShowing"><small>Now showing</small><span id="nowName">Eiffel Tower, Paris</span></div>
+    <div class="now-showing" id="nowShowing"><small>Now showing</small><span id="nowName">Golden Gate Bridge, San Francisco</span></div>
   </section>
 
   <div class="marquee" aria-hidden="true">
@@ -308,7 +301,7 @@
       <div class="steps">
         <div class="step reveal">
           <span class="num">1</span>
-          <div class="vis" style="--atlas:url('/assets/img/tiles-eiffel.webp')">
+          <div class="vis" style="--atlas:url('/assets/img/tiles-tajmahal.webp')">
             <div class="mini" style="background-position:33.33% 0"></div>
             <div class="mini dim" style="background-position:100% 0;margin-left:-26px;margin-top:30px"></div>
             <div class="mini" style="background-position:0 100%"></div>
@@ -326,7 +319,7 @@
         </div>
         <div class="step reveal" style="transition-delay:.24s">
           <span class="num">3</span>
-          <div class="vis"><div class="vis-wonder" style="background-image:url('/assets/w/machupicchu_fact.webp')"></div></div>
+          <div class="vis"><div class="vis-wonder" style="background-image:url('/assets/w/goldengate_fact.webp')"></div></div>
           <h3>Reveal the wonder</h3>
           <p>Clear the board and the painting comes to life, followed by a fact and a quiz.</p>
         </div>
@@ -339,8 +332,8 @@
     <div class="wrap wonders-bar reveal">
       <div>
         <span class="kicker">The journey</span>
-        <h2>Sixty wonders.<br>One extraordinary trip.</h2>
-        <p>From Paris to Petra, Kyoto to Cusco. Each level is a new place, with gentle starts, tricky middles and Hard peaks that reward a plan. Tap a wonder to read its stories.</p>
+        <h2>100 wonders.<br>One extraordinary trip.</h2>
+        <p>From San Francisco to Sydney. Each level is a new place, with gentle starts, tricky middles and Hard peaks that reward a plan. Tap a stop below for a preview.</p>
       </div>
       <div class="arrows"><button type="button" id="railPrev" aria-label="Previous wonders">←</button><button type="button" id="railNext" aria-label="Next wonders">→</button></div>
     </div>
@@ -365,13 +358,13 @@
   <section class="block" style="padding-top:20px">
     <div class="wrap split">
       <div class="split-media device-stack reveal">
-        <div class="ipad a"><img src="/assets/img/ipad-levelcard.webp?v=60" alt="Wonderlay level card for Persepolis, a Hard level" loading="lazy"></div>
-        <div class="ipad b"><img src="/assets/img/ipad-win-kinkaku.webp" alt="Wonderlay win screen at Kinkaku-ji with a fun fact" loading="lazy"></div>
+        <div class="ipad a"><img src="/assets/w/towerbridge_fact.webp" alt="Tower Bridge painting" loading="lazy"></div>
+        <div class="ipad b"><img src="/assets/w/bigben_fact.webp" alt="Big Ben painting" loading="lazy"></div>
       </div>
       <div class="reveal">
         <span class="kicker">A true story with every win</span>
         <h2>Come for the puzzle.<br>Leave a little <em class="gold-text">wiser.</em></h2>
-        <p class="lede">Every wonder ends with a fact worth repeating at dinner, each one checked against a source. Did you know Kinkaku-ji's original pavilion burned down in 1950 and was rebuilt?</p>
+        <p class="lede">Every wonder ends with a fact worth repeating at dinner, each one checked against a source.</p>
         <ul class="ticks">
           <li><span><b>Fun facts, sourced.</b> Four true stories for every wonder, from rivets to royal elephants.</span></li>
           <li><span><b>Quiz after the climb.</b> Answer right for coins. Three in a row earns a free Hint.</span></li>
@@ -384,8 +377,8 @@
   <section class="block" style="padding-top:20px">
     <div class="wrap split rev">
       <div class="split-media device-stack reveal">
-        <div class="ipad a"><img src="/assets/img/ipad-passport.webp?v=60" alt="The Wonderlay Passport with 60 wonder stamps" loading="lazy"></div>
-        <div class="ipad b"><img src="/assets/img/ipad-stamp.webp?v=60" alt="A Passport stamp for Mont-Saint-Michel" loading="lazy"></div>
+        <div class="ipad a"><img src="/assets/w/montstmichel_fact.webp" alt="Mont-Saint-Michel painting" loading="lazy"></div>
+        <div class="ipad b"><img src="/assets/img/ipad-stamp.webp?v=100" alt="Golden Gate Bridge Passport stamp, wonder 1 of 100" loading="lazy"></div>
       </div>
       <div class="reveal">
         <span class="kicker">Your Passport</span>
@@ -421,19 +414,6 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ======================= TRAILER ======================= -->
-  <section class="block" id="trailer" style="padding-top:20px">
-    <div class="wrap trailer">
-      <div class="reveal">
-        <span class="kicker">Watch</span>
-        <h2>The journey<br>in thirty seconds.</h2>
-        <p>Take a tour in half a minute, set to the game's own soundtrack. Then imagine finishing each one yourself.</p>
-        <div class="cta-row"><a class="btn btn-gold" href="#get">Join the beta</a><button class="btn btn-ghost" type="button" id="soundBtn">Play with sound</button></div>
-      </div>
-      <video class="reveal" id="trailerVid" src="/assets/video/wonderlay-trailer.mp4?v=60" poster="/assets/video/trailer-poster.jpg" muted loop playsinline preload="none" aria-label="Wonderlay trailer"></video>
     </div>
   </section>
 
@@ -485,6 +465,6 @@
   </footer>
   <div class="toast" id="toast"></div>
 
-  <script src="/assets/site.js?v=60" defer></script>
+  <script src="/assets/site.js?v=100" defer></script>
 </body>
 </html>

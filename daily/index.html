@@ -13,7 +13,7 @@
   <meta property="og:title" content="Can you beat my Daily Wonder?">
   <meta property="og:description" content="Same board, same tiles. Clear it in Wonderlay on iPhone or iPad.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://wonderlay.skymesh.app/assets/img/og.jpg?v=60">
+  <meta property="og:image" content="https://wonderlay.skymesh.app/assets/img/icon-1024.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
@@ -46,8 +46,9 @@
     </div>
   </footer>
   <script>
-    const code = new URLSearchParams(location.search).get('code') || '';
-    const match = /^(20\d\d)(\d\d)(\d\d)$/.exec(code);
+    const codes = new URLSearchParams(location.search).getAll('code');
+    const code = codes.length === 1 ? codes[0].trim() : '';
+    const match = /^(20[2-9]\d)(\d\d)(\d\d)$/.exec(code);
     const date = match && new Date(Date.UTC(+match[1], +match[2] - 1, +match[3]));
     if (date && date.getUTCMonth() === +match[2] - 1 && date.getUTCDate() === +match[3]) {
       document.getElementById('day').textContent = 'Daily Wonder · ' +
