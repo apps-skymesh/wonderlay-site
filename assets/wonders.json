@@ -29,7 +29,7 @@
 "level": 2,
 "name": "Golden Gate Bridge",
 "place": "San Francisco, USA",
-"difficulty": "easy",
+"difficulty": "intro",
 "fact": "Its colour, International Orange, was chosen to suit its setting and stand out in fog.",
 "facts": [
 "Its colour, International Orange, was chosen to suit its setting and stand out in fog.",
@@ -78,7 +78,7 @@
 "level": 4,
 "name": "Big Ben",
 "place": "London, UK",
-"difficulty": "normal",
+"difficulty": "intro",
 "fact": "Big Ben is really the name of the great bell, not the tower.",
 "facts": [
 "Big Ben is really the name of the great bell, not the tower.",
@@ -103,7 +103,7 @@
 "level": 5,
 "name": "Stonehenge",
 "place": "Wiltshire, England",
-"difficulty": "hard",
+"difficulty": "normal",
 "fact": "It was built in phases from about 3100 BC to about 1600 BC.",
 "facts": [
 "It was built in phases from about 3100 BC to about 1600 BC.",
@@ -127,7 +127,7 @@
 "level": 6,
 "name": "Tower Bridge",
 "place": "London, UK",
-"difficulty": "relief",
+"difficulty": "superhard",
 "fact": "It took eight years to build and opened in 1894.",
 "facts": [
 "It took eight years to build and opened in 1894.",
@@ -227,7 +227,7 @@
 "level": 11,
 "name": "Brooklyn Bridge",
 "place": "New York, USA",
-"difficulty": "intro",
+"difficulty": "normal",
 "fact": "It opened on 24 May 1883 as the first fixed crossing of the East River.",
 "facts": [
 "It opened on 24 May 1883 as the first fixed crossing of the East River.",
@@ -252,7 +252,7 @@
 "level": 12,
 "name": "Mont-Saint-Michel",
 "place": "Normandy, France",
-"difficulty": "easy",
+"difficulty": "intro",
 "fact": "The tide here can rise and fall by about 14 metres.",
 "facts": [
 "The tide here can rise and fall by about 14 metres.",
@@ -423,7 +423,7 @@
 "level": 20,
 "name": "Taj Mahal",
 "place": "Agra, India",
-"difficulty": "superhard",
+"difficulty": "easy",
 "fact": "Shah Jahan built it for his wife Mumtaz Mahal, who died in 1631.",
 "facts": [
 "Shah Jahan built it for his wife Mumtaz Mahal, who died in 1631.",
@@ -448,7 +448,7 @@
 "level": 21,
 "name": "Charles Bridge",
 "place": "Prague, Czechia",
-"difficulty": "intro",
+"difficulty": "relief",
 "fact": "Building began at 5:31 am on 9 July 1357, a date that reads the same both ways: 1357 9 7 5 31.",
 "facts": [
 "Building began at 5:31 am on 9 July 1357, a date that reads the same both ways: 1357 9 7 5 31.",
@@ -546,7 +546,7 @@
 "level": 25,
 "name": "Newgrange",
 "place": "County Meath, Ireland",
-"difficulty": "hard",
+"difficulty": "normal",
 "fact": "It was built around 3100 BC, before Stonehenge and the Egyptian pyramids.",
 "facts": [
 "It was built around 3100 BC, before Stonehenge and the Egyptian pyramids.",
@@ -618,7 +618,7 @@
 "level": 28,
 "name": "Forbidden City",
 "place": "Beijing, China",
-"difficulty": "normal",
+"difficulty": "hard",
 "fact": "It was built from 1406 to 1420 by more than a million workers.",
 "facts": [
 "It was built from 1406 to 1420 by more than a million workers.",
@@ -740,7 +740,7 @@
 "level": 33,
 "name": "Edinburgh Castle",
 "place": "Edinburgh, Scotland",
-"difficulty": "normal",
+"difficulty": "hard",
 "fact": "It stands on the plug of an extinct volcano.",
 "facts": [
 "It stands on the plug of an extinct volcano.",
@@ -887,7 +887,7 @@
 "level": 39,
 "name": "Carcassonne",
 "place": "Occitanie, France",
-"difficulty": "normal",
+"difficulty": "easy",
 "fact": "Its walled city has two rings of walls and 52 towers.",
 "facts": [
 "Its walled city has two rings of walls and 52 towers.",
@@ -912,7 +912,7 @@
 "level": 40,
 "name": "Great Wall of China",
 "place": "China",
-"difficulty": "superhard",
+"difficulty": "hard",
 "fact": "A 2012 survey measured all its walls and trenches at 21,196 km.",
 "facts": [
 "A 2012 survey measured all its walls and trenches at 21,196 km.",
@@ -1131,7 +1131,7 @@
 "level": 56,
 "name": "Cahokia Mounds",
 "place": "Illinois, United States",
-"difficulty": "relief",
+"difficulty": "normal",
 "fact": "Cahokia was a large settlement of the Mississippian culture near the Mississippi River.",
 "facts": [
 "Cahokia was a large settlement of the Mississippian culture near the Mississippi River.",
@@ -1144,7 +1144,7 @@
 "level": 57,
 "name": "Cliff Palace",
 "place": "Mesa Verde, Colorado, United States",
-"difficulty": "normal",
+"difficulty": "intro",
 "fact": "Ancestral Pueblo people built Cliff Palace beneath a natural rock overhang at Mesa Verde.",
 "facts": [
 "Ancestral Pueblo people built Cliff Palace beneath a natural rock overhang at Mesa Verde.",
