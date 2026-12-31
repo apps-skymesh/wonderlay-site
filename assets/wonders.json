@@ -223,31 +223,6 @@
 }
 },
 {
-"id": "angkorwat",
-"level": 10,
-"name": "Angkor Wat",
-"place": "Siem Reap, Cambodia",
-"difficulty": "superhard",
-"fact": "It is the largest religious complex in the world.",
-"facts": [
-"It is the largest religious complex in the world.",
-"Unlike most temples of its kind, it faces west.",
-"It appears on Cambodia's national flag.",
-"Its moat is 190 metres wide and over 5 km around."
-],
-"quiz": {
-"q": "Which national flag shows Angkor Wat?",
-"options": [
-"Cambodia",
-"Thailand",
-"Vietnam"
-],
-"answer": 0,
-"why": "It is the symbol of Cambodia.",
-"source": "https://en.wikipedia.org/wiki/Angkor_Wat"
-}
-},
-{
 "id": "brooklyn",
 "level": 11,
 "name": "Brooklyn Bridge",
@@ -368,30 +343,6 @@
 "answer": 0,
 "why": "Fire then destroyed its wooden parts.",
 "source": "https://en.wikipedia.org/wiki/Persepolis"
-}
-},
-{
-"id": "kinkakuji",
-"level": 16,
-"name": "Kinkaku-ji",
-"place": "Kyoto, Japan",
-"difficulty": "relief",
-"fact": "Its top two floors are covered in pure gold leaf.",
-"facts": [
-"Its top two floors are covered in pure gold leaf.",
-"Its story begins in 1397, when a shogun bought the villa.",
-"The original pavilion burned down in 1950 and was rebuilt."
-],
-"quiz": {
-"q": "What covers its top two floors?",
-"options": [
-"Gold leaf",
-"Copper",
-"Lacquer"
-],
-"answer": 0,
-"why": "Pure gold leaf.",
-"source": "https://en.wikipedia.org/wiki/Kinkaku-ji"
 }
 },
 {
@@ -1198,19 +1149,6 @@
 "facts": [
 "Ancestral Pueblo people built Cliff Palace beneath a natural rock overhang at Mesa Verde.",
 "Its rooms and round kivas are built into a sandstone alcove."
-],
-"art": "play"
-},
-{
-"id": "chanchan",
-"level": 58,
-"name": "Chan Chan",
-"place": "Trujillo, Peru",
-"difficulty": "normal",
-"fact": "Chan Chan was the capital of the Chimú kingdom on Peru’s northern coast.",
-"facts": [
-"Chan Chan was the capital of the Chimú kingdom on Peru’s northern coast.",
-"The city’s adobe compounds include walls decorated with geometric and marine designs."
 ],
 "art": "play"
 },
